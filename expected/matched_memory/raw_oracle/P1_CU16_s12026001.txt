@@ -1,0 +1,3 @@
+trial 0 m 96000 UE 136.2779 lightCE 135.2923 maxload 347
+trial 1 m 96000 UE 136.3487 lightCE 135.3643 maxload 345
+trial 2 m 96000 UE 136.3045 lightCE 135.3165 maxload 339

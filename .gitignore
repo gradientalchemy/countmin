@@ -1,0 +1,10 @@
+out/
+data/ml-latest-small/
+data/ml-latest-small.zip
+data/ml_trace_movieids_dense.txt
+__pycache__/
+.DS_Store
+.ruff_cache/
+.venv/
+.env
+.env.*

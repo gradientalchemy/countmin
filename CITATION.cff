@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using the metadata below."
+title: "Reproducibility package for 'Exact Large-System Error of Conservative-Update Count-Min Sketches'"
+type: software
+authors:
+  - given-names: "Tharun Kumar Reddy"
+    family-names: "Amanaganti"
+  - given-names: "Sampath"
+    family-names: "Alampalli"
+version: "1.0.0"
+license: "BSD-2-Clause"

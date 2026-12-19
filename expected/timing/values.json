@@ -1,0 +1,221 @@
+{
+ "note": "Reference values (not timings) of the 54 runs of the running-time study, from the original run of the paper (Linux x86_64).",
+ "values": {
+  "direct_S_sub_L50_b05_m12000": {
+   "UE": 75.911107,
+   "se": 0.005909
+  },
+  "direct_S_sub_L50_b05_m48000": {
+   "UE": 75.910354,
+   "se": 0.00824
+  },
+  "direct_S_sub_L50_b05_m200000": {
+   "UE": 75.909269,
+   "se": 0.00519
+  },
+  "direct_O_obs_L50_b30_m12000": {
+   "UE": 61.205045,
+   "se": 0.02155
+  },
+  "direct_O_obs_L50_b30_m48000": {
+   "UE": 61.186936,
+   "se": 0.01305
+  },
+  "direct_O_obs_L50_b30_m200000": {
+   "UE": 61.19134,
+   "se": 0.007391
+  },
+  "direct_H_obs_L400_b30_m12000": {
+   "UE": 491.30273,
+   "se": 0.135
+  },
+  "direct_H_obs_L400_b30_m48000": {
+   "UE": 491.49146,
+   "se": 0.09555
+  },
+  "direct_H_obs_L400_b30_m200000": {
+   "UE": 491.86526,
+   "se": 0.1166
+  },
+  "hyb_rk2_S_sub_L50_b05_K4000_s0": {
+   "UE": 75.81520661,
+   "se": null
+  },
+  "hyb_rk2_S_sub_L50_b05_K4000_s1": {
+   "UE": 75.81008544,
+   "se": null
+  },
+  "hyb_rk2_S_sub_L50_b05_K4000_s2": {
+   "UE": 75.81004601,
+   "se": null
+  },
+  "hyb_rk2_S_sub_L50_b05_K8000_s0": {
+   "UE": 75.81663494,
+   "se": null
+  },
+  "hyb_rk2_S_sub_L50_b05_K8000_s1": {
+   "UE": 75.89225223,
+   "se": null
+  },
+  "hyb_rk2_S_sub_L50_b05_K8000_s2": {
+   "UE": 75.85817383,
+   "se": null
+  },
+  "hyb_rk2_S_sub_L50_b05_K16000_s0": {
+   "UE": 75.91007596,
+   "se": null
+  },
+  "hyb_rk2_S_sub_L50_b05_K16000_s1": {
+   "UE": 75.89401592,
+   "se": null
+  },
+  "hyb_rk2_S_sub_L50_b05_K16000_s2": {
+   "UE": 75.89652971,
+   "se": null
+  },
+  "hyb_rk2_S_sub_L50_b05_K32000_s0": {
+   "UE": 75.87167242,
+   "se": null
+  },
+  "hyb_euler_S_sub_L50_b05_K16000_s0": {
+   "UE": 75.9706093,
+   "se": null
+  },
+  "hyb_euler_S_sub_L50_b05_K16000_s1": {
+   "UE": 75.94914477,
+   "se": null
+  },
+  "hyb_euler_S_sub_L50_b05_K32000_s0": {
+   "UE": 75.92564724,
+   "se": null
+  },
+  "hyb_euler_S_sub_L50_b05_K32000_s1": {
+   "UE": 75.93789648,
+   "se": null
+  },
+  "hyb_rk2_S_sub_L50_b05_N12000_K8000_s0": {
+   "UE": 75.85278562,
+   "se": null
+  },
+  "hyb_rk2_O_obs_L50_b30_K4000_s0": {
+   "UE": 61.18479623,
+   "se": null
+  },
+  "hyb_rk2_O_obs_L50_b30_K4000_s1": {
+   "UE": 61.18472748,
+   "se": null
+  },
+  "hyb_rk2_O_obs_L50_b30_K4000_s2": {
+   "UE": 61.18441204,
+   "se": null
+  },
+  "hyb_rk2_O_obs_L50_b30_K8000_s0": {
+   "UE": 61.18512269,
+   "se": null
+  },
+  "hyb_rk2_O_obs_L50_b30_K8000_s1": {
+   "UE": 61.18566279,
+   "se": null
+  },
+  "hyb_rk2_O_obs_L50_b30_K8000_s2": {
+   "UE": 61.18594142,
+   "se": null
+  },
+  "hyb_rk2_O_obs_L50_b30_K16000_s0": {
+   "UE": 61.18486496,
+   "se": null
+  },
+  "hyb_rk2_O_obs_L50_b30_K16000_s1": {
+   "UE": 61.1826526,
+   "se": null
+  },
+  "hyb_rk2_O_obs_L50_b30_K16000_s2": {
+   "UE": 61.18563225,
+   "se": null
+  },
+  "hyb_rk2_O_obs_L50_b30_K32000_s0": {
+   "UE": 61.18364133,
+   "se": null
+  },
+  "hyb_euler_O_obs_L50_b30_K16000_s0": {
+   "UE": 61.22726546,
+   "se": null
+  },
+  "hyb_euler_O_obs_L50_b30_K16000_s1": {
+   "UE": 61.22891134,
+   "se": null
+  },
+  "hyb_euler_O_obs_L50_b30_K32000_s0": {
+   "UE": 61.20744055,
+   "se": null
+  },
+  "hyb_euler_O_obs_L50_b30_K32000_s1": {
+   "UE": 61.20667557,
+   "se": null
+  },
+  "hyb_rk2_O_obs_L50_b30_N12000_K8000_s0": {
+   "UE": 61.18507423,
+   "se": null
+  },
+  "hyb_rk2_H_obs_L400_b30_K4000_s0": {
+   "UE": 491.5534477,
+   "se": null
+  },
+  "hyb_rk2_H_obs_L400_b30_K4000_s1": {
+   "UE": 491.5509658,
+   "se": null
+  },
+  "hyb_rk2_H_obs_L400_b30_K4000_s2": {
+   "UE": 491.5510374,
+   "se": null
+  },
+  "hyb_rk2_H_obs_L400_b30_K8000_s0": {
+   "UE": 491.5958854,
+   "se": null
+  },
+  "hyb_rk2_H_obs_L400_b30_K8000_s1": {
+   "UE": 491.5935254,
+   "se": null
+  },
+  "hyb_rk2_H_obs_L400_b30_K8000_s2": {
+   "UE": 491.5937323,
+   "se": null
+  },
+  "hyb_rk2_H_obs_L400_b30_K16000_s0": {
+   "UE": 491.6084195,
+   "se": null
+  },
+  "hyb_rk2_H_obs_L400_b30_K16000_s1": {
+   "UE": 491.6058015,
+   "se": null
+  },
+  "hyb_rk2_H_obs_L400_b30_K16000_s2": {
+   "UE": 491.6077796,
+   "se": null
+  },
+  "hyb_rk2_H_obs_L400_b30_K32000_s0": {
+   "UE": 491.6102164,
+   "se": null
+  },
+  "hyb_euler_H_obs_L400_b30_K16000_s0": {
+   "UE": 494.2703668,
+   "se": null
+  },
+  "hyb_euler_H_obs_L400_b30_K16000_s1": {
+   "UE": 494.270223,
+   "se": null
+  },
+  "hyb_euler_H_obs_L400_b30_K32000_s0": {
+   "UE": 492.9235189,
+   "se": null
+  },
+  "hyb_euler_H_obs_L400_b30_K32000_s1": {
+   "UE": 492.9198746,
+   "se": null
+  },
+  "hyb_rk2_H_obs_L400_b30_N12000_K8000_s0": {
+   "UE": 491.5940863,
+   "se": null
+  }
+ }
+}
